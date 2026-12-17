@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Campus Location | Catalyzer+ Version 2</title>
+  <meta name="description" content="Contact Catalyzer+ Coaching Institute. Campus Address: Maa Ambika Palace 1st floor, near ICICI BANK Hanuman Nagar Kankarbagh Patna - 800020. Phone: 9430920028 / 9472270458.">
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">
+        <img src="../images/logo.png" alt="Catalyzer+ Logo" class="brand-logo">
+        <div>
+          <span class="brand-name">CATALYZER<span>+</span></span>
+          <span class="brand-sub">SKPD GROUP • ESTD. 2023</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="courses.html" class="nav-link">Courses & Batches</a></li>
+        <li><a href="cats-test.html" class="nav-link">CATS Test (₹2000)</a></li>
+        <li><a href="schooling.html" class="nav-link">Schooling (Class 5-8)</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="cats-test.html" class="badge-cats-nav">
+          ⭐ CATS Test ₹2000
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Header -->
+  <section style="padding: 3.5rem 0 2rem;">
+    <div class="container">
+      <span class="section-label">GET IN TOUCH</span>
+      <h1 class="section-title text-gradient">Contact & Campus Location</h1>
+      <p style="color: var(--text-muted); max-width: 650px; font-size: 1.05rem; margin-top: 0.5rem;">
+        Have questions about admissions, batch timings, CATS offline exam, or Schooling? Visit our Hanuman Nagar campus or connect with our counselors.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Details & Form Grid -->
+  <section style="padding: 1rem 0 5rem;">
+    <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start;">
+      
+      <!-- Contact Cards -->
+      <div style="display: flex; flex-direction: column; gap: 1.2rem;">
+        
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 1.8rem;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.4rem;">📍</div>
+          <h3 style="font-size: 1.1rem; color: #FFF; margin-bottom: 0.3rem;">Campus Address</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">
+            Maa Ambika Palace 1st floor, near ICICI BANK Hanuman Nagar Kankarbagh Patna - 800020
+          </p>
+        </div>
+
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 1.8rem;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.4rem;">📞</div>
+          <h3 style="font-size: 1.1rem; color: #FFF; margin-bottom: 0.3rem;">Admission Helplines</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">
+            <a href="tel:9430920028" style="color: var(--primary-hover); font-weight: 700;">9430920028</a> &nbsp;|&nbsp; 
+            <a href="tel:9472270458" style="color: var(--primary-hover); font-weight: 700;">9472270458</a>
+          </p>
+        </div>
+
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 1.8rem;">
+          <div style="font-size: 1.5rem; margin-bottom: 0.4rem;">✉️</div>
+          <h3 style="font-size: 1.1rem; color: #FFF; margin-bottom: 0.3rem;">Email Inquiry</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">
+            <a href="mailto:catalyzerplus@gmail.com" style="color: #FFF;">catalyzerplus@gmail.com</a>
+          </p>
+        </div>
+
+        <div style="background: rgba(245,158,11,0.06); border: 1px solid rgba(245,158,11,0.25); border-radius: var(--radius-lg); padding: 1.5rem;">
+          <h4 style="color: var(--gold); font-size: 0.98rem; margin-bottom: 0.3rem;">🧭 Landmark Directions</h4>
+          <p style="color: var(--text-muted); font-size: 0.88rem;">
+            Located right opposite ICICI Bank in Hanuman Nagar, Kankarbagh. Easily accessible by auto & bus routes across Patna.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Minimal Inquiry Form -->
+      <div class="form-card" style="margin: 0; max-width: 100%;">
+        <h2 style="font-size: 1.6rem; color: #FFF; margin-bottom: 0.5rem;">Book Campus Visit & Counseling</h2>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">Reserve a 1-on-1 counseling slot with our senior faculty.</p>
+
+        <form id="contactForm" onsubmit="event.preventDefault(); showToast('Thank you! Your campus visit request has been registered.');">
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input type="text" class="form-input" placeholder="Enter student / parent name" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Mobile Number *</label>
+            <input type="tel" class="form-input" placeholder="Enter 10-digit mobile number" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Course of Interest</label>
+            <select class="form-select">
+              <option>CATS Offline Test Series (Fee: ₹2000)</option>
+              <option>School Integrated Program (Class 5 - 8 | 9 am - 2 pm)</option>
+              <option>NEET (For Medical)</option>
+              <option>JEE (For Engineering)</option>
+              <option>Foundation (Class XI & XII)</option>
+              <option>Pre-Foundation (Class IX & X)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Preferred Visit Date & Time</label>
+            <input type="datetime-local" class="form-input">
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 0.5rem;">
+            Submit Visit Request →
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>
+        <div style="font-family: var(--font-heading); font-weight: 800; font-size: 1.2rem; color: #FFF;">CATALYZER<span>+</span></div>
+        <p style="font-size: 0.82rem; color: var(--text-subtle); margin-top: 0.3rem;">
+          SKPD Group • Estd. 2023. Maa Ambika Palace 1st Floor, Hanuman Nagar Kankarbagh Patna - 800020
+        </p>
+      </div>
+      <div>
+        <p style="font-size: 0.88rem; color: var(--text-muted);">📞 Helplines: <strong>9430920028</strong> | <strong>9472270548</strong></p>
+      </div>
+      <div style="font-size: 0.82rem; color: var(--text-subtle);">
+        © 2026 Catalyzer+ Version 2. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
